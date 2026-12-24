@@ -1,5 +1,8 @@
 # Change Log
 
+### 2.8.5 - 2026-12-24
+- Updated to Mermaid library version 
+
 ### 2.8.4 - 2026-11-02
 - Login, diagram sync, and AI features now follow VS Code's `http.proxy` (and `HTTPS_PROXY` / `HTTP_PROXY`). Failures show a clear error instead of failing silently.
 - Markdown preview diagrams now have the diagram preview controls: theme, SVG and PNG export, pan, zoom in, zoom out, and fit.

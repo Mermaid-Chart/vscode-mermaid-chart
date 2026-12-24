@@ -73,7 +73,7 @@ To sign in, open the Mermaid icon in the activity bar and use **Sign in**, or **
 > **Prefer to work without an account?**<br/>
 > [Mermaid Preview](https://marketplace.visualstudio.com/items?itemName=vstirbu.vscode-mermaid-preview) is free and local: live preview, pan and zoom, PNG/SVG export, syntax highlighting, snippets and Markdown rendering — no account, no sign-up, no trial.
 
-![Image illustrating accessible diagrams in explorer panel](https://mermaid.ai/docs/img/plugins/vscode-plugin.gif)
+![Image illustrating accessible diagrams in explorer panel](readme-assets/vscode-plugin.gif)
 
 ## Mermaid Sidebar
 
@@ -82,22 +82,22 @@ Once you are signed in, the Mermaid icon in the activity bar gives you your diag
 ### Settings
 A new **Settings** section in the sidebar lets you control your privacy directly from the extension. **Enable Telemetry** is on by default and sends usage analytics that help us find and fix bugs faster — turn it off anytime if you'd rather not share data (VS Code's own telemetry setting must also be enabled for events to be sent).
 
-![Mermaid Sidebar Settings](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-settings.png)
+![Mermaid Sidebar Settings](readme-assets/vscode-plugin-sidebar-settings.png)
 
 ### Home
 Home lists the projects and diagrams from your Mermaid account, so you can open, edit, link and manage them without leaving VS Code. Right-click any diagram for the full set of actions, and use the **+** button at project level to add a new diagram.
 
-![Mermaid Sidebar Home](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-home.png)
+![Mermaid Sidebar Home](readme-assets/vscode-plugin-sidebar-home.png)
 
 ### Improve diagram
 The **Improve diagram** view has an updated UI in the sidebar. Open a `.mmd` or `.mermaid` file, run Improve Diagram, and the sidebar shows two AI suggestions for the active diagram — one focused on layout and grouping, one on styling — with a model dropdown, **Refresh** and **Cancel**, and a diff preview before you apply anything.
 
-![Improve diagram sidebar](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-improve-diagram.png)
+![Improve diagram sidebar](readme-assets/vscode-plugin-sidebar-improve-diagram.png)
 
 ### Review Mermaid Sync
 Click the **GitHub icon** in the sidebar title bar to switch to the Mermaid Sync review view. From now on, whenever you run **Mermaid: Review Mermaid Sync** or `git pull` brings in diagram updates from the [Mermaid Diagram Sync GitHub App](https://github.com/marketplace/mermaid-diagram-sync), the affected `.mmd` and `.mermaid` files are listed here for review. Click the GitHub icon again to leave this view and go back to your diagrams.
 
-![Review Mermaid Sync sidebar](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-review-mermaid-sync.png)
+![Review Mermaid Sync sidebar](readme-assets/vscode-plugin-sidebar-review-mermaid-sync.png)
 
 > **Note**<br/>
 > For more details on Improve Diagram and Review Mermaid Sync, check their individual sections further down in this README.
@@ -105,11 +105,11 @@ Click the **GitHub icon** in the sidebar title bar to switch to the Mermaid Sync
 ### Send us feedback
 If something does not work or gets in your way, you can report it from the sidebar without leaving the editor. Open the feedback section and click **Open feedback form**.
 
-![Send us feedback](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-feedback.png)
+![Send us feedback](readme-assets/vscode-plugin-sidebar-feedback.png)
 
 Tell us what you were doing, how often it happens, and describe the problem. Your email is required so we can reply to you there once we have looked into it. You can send one feedback submission per day, and the reload icon clears the form if you want to start over.
 
-![Feedback form](https://mermaid.ai/docs/img/plugins/vscode-plugin-sidebar-feedback-form.png)
+![Feedback form](readme-assets/vscode-plugin-sidebar-feedback-form.png)
 
 ### Reload & Diagram help icons
 - **Reload** — reloads the Mermaid sidebar, refreshing the current section and clearing the feedback form if it is open.
@@ -205,7 +205,7 @@ We provide two convenient authentication methods to accommodate different develo
 - **Persistent access**: Once authenticated, no need to re-enter tokens or manage authentication manually
 
 
-![Authentication Flow](https://mermaid.ai/docs/img/plugins/vscode-plugin-authentication.gif)
+![Authentication Flow](readme-assets/vscode-plugin-authentication.gif)
 
 
 ### Generate AI-powered diagrams directly from your code!
@@ -214,11 +214,11 @@ Just mention **@mermaid-chart** in any GitHub Copilot Chat and describe the diag
  Whether it's a class diagram, sequence diagram, entity relationship diagram, or more — the AI assistant will analyze the code, generate the appropriate Mermaid syntax, and instantly show a live preview.<br>
 Let your code speak for itself — effortlessly.
 
-![Image illustrating accessible diagrams in explorer panel](https://mermaid.ai/docs/img/plugins/ai-generate-diagram.gif)
+![Image illustrating accessible diagrams in explorer panel](readme-assets/ai-generate-diagram.gif)
 
 With Smart Diagram Regeneration, when your source code or requirements change, the extension can detect these changes and offer to update related diagrams with a single click.
 
-![Image illustrating accessible diagrams in explorer panel](https://mermaid.ai/docs/img/plugins/vscode-plugin-update-diagram.gif)
+![Image illustrating accessible diagrams in explorer panel](readme-assets/vscode-plugin-update-diagram.gif)
 
 
 ### AI-Powered Repair Diagram 
@@ -229,7 +229,7 @@ With Smart Diagram Regeneration, when your source code or requirements change, t
 > **Note**<br/>
 > AI-powered repair diagram feature requires an active Mermaid account with available AI credits.
 
-![vscode-plugin-repair-diagram](https://mermaid.ai/docs/img/plugins/vscode-plugin-repair-diagram.gif)
+![vscode-plugin-repair-diagram](readme-assets/vscode-plugin-repair-diagram.gif)
 
 ### Improve Diagram
 
@@ -244,7 +244,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 > **Note**<br/>
 > Improve Diagram uses the VS Code Language Model API. Install a supported chat extension (for example GitHub Copilot Chat or Cursor AI) and accept the permission prompt when the extension requests language model access.
 
-![vscode-plugin-improve-diagram](https://mermaid.ai/docs/img/plugins/vscode-plugin-improve-diagram.gif)
+![vscode-plugin-improve-diagram](readme-assets/vscode-plugin-improve-diagram.gif)
 
 
 
@@ -255,7 +255,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Before generating, you can easily select the specific files you want to include, giving you full control over the output.<br>
 - Understand your cloud setup at a glance — no manual effort required.
 
-![vscode-plugin-cloud-diagram](https://mermaid.ai/docs/img/plugins/vscode-plugin-cloud-diagram.gif)
+![vscode-plugin-cloud-diagram](readme-assets/vscode-plugin-cloud-diagram.gif)
 
 ### Generate Entity Relationship Diagrams from Your Codebase
 - Automatically create entity relationship diagrams from your database schemas and code structures.<br>
@@ -264,7 +264,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Perfect for documenting database designs, understanding data relationships, and onboarding new team members.<br>
 - Visualize your data architecture effortlessly — from code to diagram in seconds.
 
-![vscode-plugin-er-diagram](https://mermaid.ai/docs/img/plugins/er-diagram-vscode-plugin.gif)
+![vscode-plugin-er-diagram](readme-assets/er-diagram-vscode-plugin.gif)
 
 ### Generate Docker Architecture Diagrams
 - Visualize your containerized applications and Docker infrastructure with AI-powered diagram generation.<br>
@@ -273,7 +273,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Before generating, you can select specific Docker configuration files to include in your diagram.<br>
 - Understand your containerized architecture at a glance — perfect for documentation and team collaboration.
 
-![vscode-plugin-docker-diagram](https://mermaid.ai/docs/img/plugins/docker-diagram-vscode-plugin.gif)
+![vscode-plugin-docker-diagram](readme-assets/docker-diagram-vscode-plugin.gif)
 
 ### Generate Code Ownership Diagrams 
 - Code ownership analysis provides a visual representation of team contributions to specific files or packages, helping identify maintainers and streamline collaboration.
@@ -288,7 +288,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Perfect for understanding team responsibilities, improving collaboration, and streamlining code reviews.<br>
 - Visualize code ownership effortlessly — from codebase to diagram in seconds.
 
-![vscode-plugin-ownership-diagram](https://mermaid.ai/docs/img/plugins/vscode-analyze_code_ownership_diagram.gif)
+![vscode-plugin-ownership-diagram](readme-assets/vscode-analyze_code_ownership_diagram.gif)
 
 ### Generate Dependency Diagrams from Your Codebase
 - The Dependency Diagram provides a visual overview of all packages used in your project, highlighting their security and update status. It categorizes dependencies based on their version lag and known vulnerabilities, helping teams identify potential risks and prioritize updates effectively.<br>
@@ -303,7 +303,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - The diagram helps development and security teams maintain package health, prevent exploits, and streamline dependency management.<br>
 - Visualize your dependency health effortlessly — from codebase to diagram in seconds.
 
-![vscode-plugin-dependency-diagram](https://mermaid.ai/docs/img/plugins/vscode-dependency-diagram.gif)
+![vscode-plugin-dependency-diagram](readme-assets/vscode-dependency-diagram.gif)
 
 ### Generate Execution Sequence Diagrams from Modular Code
 - Transform your complex codebase into clear, visual sequence diagrams that show how your components interact and communicate with each other.<br>
@@ -315,7 +315,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Perfect for documenting complex workflows, understanding system architecture, improving code maintainability.<br>
 - Visualize your code execution effortlessly and enhance your development workflow.
 
-![vscode-plugin-sequence-diagram](https://mermaid.ai/docs/img/plugins/vscode-generate-execution-sequence.gif)
+![vscode-plugin-sequence-diagram](readme-assets/vscode-generate-execution-sequence.gif)
 
 ### Generate C4 Top-Down Architecture Diagrams from Your Codebase
 - Automatically create comprehensive C4 architecture diagrams that visualize your entire system's structure, components, and relationships.<br>
@@ -327,7 +327,7 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - Perfect for system documentation, architectural reviews, onboarding new team members, and maintaining architectural clarity.<br>
 - Visualize your entire system architecture from top-down perspective effortlessly.
 
-![vscode-plugin-c4-diagram](https://mermaid.ai/docs/img/plugins/vscode-generate-c4-architecture.gif)
+![vscode-plugin-c4-diagram](readme-assets/vscode-generate-c4-architecture.gif)
 
 ### Generate Mermaid Diagrams from Your Code Files
 - Turn source code into Mermaid diagrams with AI — analyze components, relationships, and structure, then generate the diagram.<br>
@@ -338,26 +338,26 @@ Refine existing diagrams with AI-suggested layout and styling improvements — w
 - **How it works:** The `/generate_diagram_from_code` handler lets you select code files to analyze, then shows a list of suitable diagram types (flowchart, class diagram, sequence diagram, state diagram, ER diagram, architecture diagram, mindmap, and more). Once you pick a type, the AI analyzes components, relationships, and flow in your code and generates a Mermaid diagram.<br>
 - **Turn off CodeLens:** If you prefer not to see CodeLens on code files, open VS Code Settings, search for `Mermaid: Show Generate Diagram Code Lens`, and uncheck it.
 
-![vscode-plugin-generate-diagram-from-code](https://mermaid.ai/docs/img/plugins/vscode-generate-generate-diagram-from-code.gif)
+![vscode-plugin-generate-diagram-from-code](readme-assets/vscode-generate-generate-diagram-from-code.gif)
 
 ### Real-Time local Edit & Preview 
 Now you get a side-by-side real time preview of the mermaid diagram while editing the diagram locally. This helps the user to see the true power of a mermaid's text-based diagram, where each change in text is reflected immediately on the diagram.
 
-![Real-Time local Edit & Preview](https://mermaid.ai/docs/img/plugins/vscode-plugin-full-view.png)
+![Real-Time local Edit & Preview](readme-assets/vscode-plugin-full-view.png)
 
 ### Syntax Highlighting 
 We now support syntax highlighting for all Mermaid diagrams when writing the Mermaid code. The syntax highlighting works well with the developer selected theme for VS Code. 
 
-![Syntax Highlighting](https://mermaid.ai/docs/img/plugins/vscode-plugin-highlighting-dark.png)
+![Syntax Highlighting](readme-assets/vscode-plugin-highlighting-dark.png)
 
 The extension also provides syntax highlighting for Mermaid diagrams embedded in Markdown files, with specific highlighting based on diagram types.
 
-![Syntax Highlighting in Markdown](https://mermaid.ai/docs/img/plugins/vscode-plugin-markdown-highlighting.png)
+![Syntax Highlighting in Markdown](readme-assets/vscode-plugin-markdown-highlighting.png)
 
 ### Pan & Zoom 
 We now support Pan and Zoom for the diagram preview, where the user pan to a specific part of a large diagram, and also set different levels of zoom based on his preference. We implemented the zoom with stickiness, so that zoom levels are not changed when you edit your diagram
 Users can of course use the reset option to resize the preview diagram to fit the screen.
-![Pan & Zoom](https://mermaid.ai/docs/img/plugins/vscode-plugin-pan.png)
+![Pan & Zoom](readme-assets/vscode-plugin-pan.png)
 
 ### Theme Selector
 Change diagram themes instantly during your current session with our new theme selector feature. This makes it easy to:
@@ -371,7 +371,7 @@ All Mermaid themes are supported including:
 
 Simply click the palette icon next to the export button to access the theme dropdown.
 
-![Theme Selector](https://mermaid.ai/docs/img/plugins/vscode-plugin-theme-selector.png)
+![Theme Selector](readme-assets/vscode-plugin-theme-selector.png)
 
 ### VS Code Theme Integration for Preview Panel
 we've enhanced preview panelkby automatically synchronizing the preview panel UI with your active VS Code theme while keeping diagram backgrounds independent.
@@ -394,18 +394,18 @@ Export your diagrams easily in both SVG and PNG formats with enhanced customizat
 
 The exported files maintain high quality and can be used across different platforms and tools with your preferred background styling.
 
-![Export Diagrams](https://mermaid.ai/docs/img/plugins/vscode-plugin-export.png)
+![Export Diagrams](readme-assets/vscode-plugin-export.png)
 
 
 ### Error Highlighting 
 While writing the mermaid code, if you encounter syntax errors, the extension highlights the syntax error with an error message, and also indicates which line in the code might be causing the error. This helps the user to locate and fix the error. 
-![Error Highlighting](https://mermaid.ai/docs/img/plugins/vscode-plugin-error-indicator.png)
+![Error Highlighting](readme-assets/vscode-plugin-error-indicator.png)
 
 ### Auto-Detect Mermaid diagrams in Markdown files
 The extension automatically detects mermaid diagrams in the markdown files using the ```mermaid``` code block. 
 
 This gives a unique opportunity for the users, they can now preview and edit the diagrams by clicking the edit diagram link directly from within the markdown file.
-![Auto-Detect Mermaid diagrams in Markdown files](https://mermaid.ai/docs/img/plugins/vscode-plugin-markdown-view.png)
+![Auto-Detect Mermaid diagrams in Markdown files](readme-assets/vscode-plugin-markdown-view.png)
 
 ### Mermaid Diagram Preview in Markdown File
 Mermaid fences in a `.md` file render in VS Code's Markdown preview. Hover a diagram to use the same controls as the diagram preview:
@@ -416,19 +416,19 @@ Mermaid fences in a `.md` file render in VS Code's Markdown preview. Hover a dia
 The diagram box background follows the theme: dark themes use a dark background, and the others use white. A syntax error replaces the diagram with the error message. 
 
 Turn this renderer off with **Mermaid: Toggle Markdown Preview Rendering**, or with **Mermaid: Markdown Preview Enabled** (`mermaidChart.markdownPreview.enabled`). When it is off, VS Code's built-in Mermaid renderer is used instead. The command and the setting stay in sync.
-![Markdown Preview](https://mermaid.ai/docs/img/plugins/vscode-plugin-markdown-mermaid-preview.png)
+![Markdown Preview](readme-assets/vscode-plugin-markdown-mermaid-preview.png)
 
 ### Support .mmd file extension as Mermaid Markdown file
 Now we provide native support for the .mmd  extension. All the local mermaid diagrams will be loaded as a .mmd file. You can notice that the .mmd also has the Mermaid logo in the file explorer view.
-![Support .mmd file extension as Mermaid Markdown file](https://mermaid.ai/docs/img/plugins/vscode-plugin-file-icons.png)
+![Support .mmd file extension as Mermaid Markdown file](readme-assets/vscode-plugin-file-icons.png)
 
 ### Smart Auto-Suggest with code snippets
 Now based on the diagram type auto suggestions for code snippets will be triggered on type of "m", and it will start showing relevant code snippets shorthand, that once selected, will expand to the proper code snippet.
-![Smart Auto-Suggest with code snippets](https://mermaid.ai/docs/img/plugins/vscode-plugin-code-suggestions.png)
+![Smart Auto-Suggest with code snippets](readme-assets/vscode-plugin-code-suggestions.png)
 
 ### Diagram Help
 If you get stuck with a diagram's syntax or want to learn about other features for a given diagram, now you can directly access the respective diagram's detailed documentation on the official mermaid.js docs. 
-![Diagram Help](https://mermaid.ai/docs/img/plugins/vscode-plugin-diagram-help.png)
+![Diagram Help](readme-assets/vscode-plugin-diagram-help.png)
 
 ### Advanced Features with your Mermaid account
 Your signed-in account also connects the extension to the Mermaid service, so you can attach diagrams to your code and get quick access to updating them.
@@ -437,7 +437,7 @@ If you do not have an account yet, sign up for free on https://mermaid.ai
 
 #### Fetch & Use existing diagrams in Side Panel
 Users can start login flow with their Mermaid account and once logged-in, in the side panel all the projects and diagrams from your account will be loaded in the side panel.
-![Fetch & Use existing diagrams in Side Panel](https://mermaid.ai/docs/img/plugins/vscode-plugin-activitybar.png)
+![Fetch & Use existing diagrams in Side Panel](readme-assets/vscode-plugin-activitybar.png)
 
 #### Enhanced Diagram Management with Context Menu
 Manage your Mermaid diagrams effortlessly with our comprehensive right-click context menu. Right-click on any diagram in the Side Panel to access all available options:
@@ -453,30 +453,30 @@ Manage your Mermaid diagrams effortlessly with our comprehensive right-click con
 - **Delete**: Remove unwanted diagrams from your workspace
 - **Duplicate**: Create a copy of the diagram for variations or backup
 - **Share**: Generate a share link for the diagram, with a chosen access level and optional email invites
-![Rigth-Click Context Menu](https://mermaid.ai/docs/img/plugins/vscode-plugin-right-click-list.png)
+![Rigth-Click Context Menu](readme-assets/vscode-plugin-right-click-list.png)
 
 #### Share diagram with a colleague
 Share any diagram from the sidebar without leaving VS Code. Right-click a diagram → **Share diagram**, choose an access level (**Can view**, **Can comment**, or **Can edit**), optionally enter colleagues' email addresses (comma-separated) to send them an invite, and the share link is copied to your clipboard automatically.
 
-![vscode-plugin-share-diagram](https://mermaid.ai/docs/img/plugins/vscode-plugin-share-diagram.gif)
+![vscode-plugin-share-diagram](readme-assets/vscode-plugin-share-diagram.gif)
 
 **Quick Add Diagram Feature:**
 Use the **+** button at the project level to quickly add new diagrams to your workspace.
-![Add Diagram button](https://mermaid.ai/docs/img/plugins/vscode-plugin-add-diagram-icon.png)
+![Add Diagram button](readme-assets/vscode-plugin-add-diagram-icon.png)
 
 
 #### Smart Sync to promote collaboration
 When a  user modifies an existing diagram, before saving it to Mermaid, it smartly checks if any modification is made in the web view, and if found, it indicates to the user to resolve any conflicts, and then save the resolved diagram back.
-![Smart Sync to promote collaboration 1](https://mermaid.ai/docs/img/plugins/vscode-plugin-smart-indicator-view.png)
+![Smart Sync to promote collaboration 1](readme-assets/vscode-plugin-smart-indicator-view.png)
 
-![Smart Sync to promote collaboration 2](https://mermaid.ai/docs/img/plugins/vscode-plugin-smart-indicator.png)
+![Smart Sync to promote collaboration 2](readme-assets/vscode-plugin-smart-indicator.png)
 
 
 ### Remote Sync Diagram Diff Preview
 - **Visual Change Comparison**: When using remote sync functionality, instantly see what changed with side-by-side diagram previews.<br>
 - **Dual Preview Mode**: View both original and updated diagrams simultaneously to understand the impact of changes.<br>
 - **Interactive Diff View**: Navigate between changes with clear visual indicators showing additions, modifications, and deletions.<br>
-![vscode-plugin-remote-sync-preview](https://mermaid.ai/docs/img/plugins/vscode-plugin-remote-sync-preview.gif)
+![vscode-plugin-remote-sync-preview](readme-assets/vscode-plugin-remote-sync-preview.gif)
 
 ### Pre-commit Diagram Regeneration
 Keep your Mermaid diagrams in sync with your code — automatically, before every commit.
@@ -495,7 +495,7 @@ After regenerate, each affected diagram appears in the **Review Mermaid Sync** s
 - Use **Accept All**, **Reject All**, **Open Changes**, or **Close Review** from the list toolbar for bulk actions.<br>
 - Closing the review by mistake still leaves the regenerated files in your git changes, so nothing is lost.<br>
 
-![vscode-plugin-pre-commit-review](https://mermaid.ai/docs/img/plugins/vscode-plugin-pre-commit-review.gif)
+![vscode-plugin-pre-commit-review](readme-assets/vscode-plugin-pre-commit-review.gif)
 
 > **This is a focused, local version of Mermaid diagram sync.** It regenerates diagrams based on your current staged changes only.
 > For full pull-request-level diagram synchronization across your entire repository use the [**Mermaid Diagram Sync GitHub App**](https://github.com/marketplace/mermaid-diagram-sync).
@@ -512,7 +512,7 @@ When you stage source files that are not yet referenced by any `.mmd` or `.merma
 - **Opt-out Anytime**: Turn off permanently via Settings → **Mermaid: Create Diagram From Stage Enabled** (`mermaidChart.createDiagramFromStage.enabled`).<br>
 - **Never Blocks Commit**: This is a soft, non-modal notification only. Your staging and commit flow is never interrupted regardless of your choice.<br>
 
-![vscode-plugin-create-diagram-from-stage](https://mermaid.ai/docs/img/plugins/vscode-plugin-create-diagram-from-stage.gif)
+![vscode-plugin-create-diagram-from-stage](readme-assets/vscode-plugin-create-diagram-from-stage.gif)
 
 
 ### Regenerate Diagram with Diff Preview
@@ -521,7 +521,7 @@ When you stage source files that are not yet referenced by any `.mmd` or `.merma
 - **Review Diff Preview**: Opens the same review UI used for Mermaid Sync app review — summary of added/changed/removed elements, highlighted diagram preview, and optional Diff code / side-by-side compare before you apply updates.<br>
 - **Synchronized Updates**: Ensures your diagrams stay synchronized with your evolving codebase through intelligent change tracking.<br>
 
-![vscode-plugin-regenerate-preview](https://mermaid.ai/docs/img/plugins/vscode-plugin-regenerate-preview.gif)
+![vscode-plugin-regenerate-preview](readme-assets/vscode-plugin-regenerate-preview.gif)
 
 ### Review Mermaid Sync
 
@@ -558,13 +558,13 @@ Open a highlighted file to use:
 
 If a path is **not** in `.mermaidignore`, the GitHub app can regenerate that diagram when related source files change on the PR and overwrite your edits. Adding the path in the commit prompt helps you keep manual diagram changes. Syntax and examples are on the [app marketplace page](https://github.com/marketplace/mermaid-diagram-sync).
 
-![vscode-plugin-review-mermaid-sync-preview](https://mermaid.ai/docs/img/plugins/vscode-plugin-review-mermaid-sync-preview.gif)
+![vscode-plugin-review-mermaid-sync-preview](readme-assets/vscode-plugin-review-mermaid-sync-preview.gif)
 
 #### Diagram diff UI upgrade
 
 The **Review Changes** experience has been upgraded with a refreshed diagram diff UI—clearer change summaries, an easier-to-scan changes list, and a more visual layout so you can compare the app proposal with the previous version at a glance. See the demo below.
 
-![vscode-plugin-review-diagram-diff-ui](https://mermaid.ai/docs/img/plugins/vscode-plugin-review-diagram-diff-ui.gif)
+![vscode-plugin-review-diagram-diff-ui](readme-assets/vscode-plugin-review-diagram-diff-ui.gif)
 
 ### Mermaid Sync Review List
 
@@ -595,7 +595,7 @@ From the list toolbar you can act on the whole review at once:
 - **Open Changes** — A Git-style unified changes view showing all diagram diffs in a single editor, so you can scan and compare every file without opening them one by one. Per-row accept/reject actions are also available in this view.
 
 
-![vscode-plugin-review-mermaid-sync-list](https://mermaid.ai/docs/img/plugins/vscode-plugin-review-mermaid-sync-list.gif)
+![vscode-plugin-review-mermaid-sync-list](readme-assets/vscode-plugin-review-mermaid-sync-list.gif)
 
 ### Diagram Diff Highlighting
 - **Enhanced Visual Clarity**: Our diagram diff previews now include advanced change highlighting to make differences even more visible and understandable.<br>
@@ -610,23 +610,23 @@ From the list toolbar you can act on the whole review at once:
 
 **Flowchart Diagram Highlighting Example:**
 <!-- Flowchart diagram highlighting example will be added here -->
-![vscode-plugin-diff-highlighting-flowchart](https://mermaid.ai/docs/img/plugins/vscode-plugin-diff-highlighting-flowchart.png) 
+![vscode-plugin-diff-highlighting-flowchart](readme-assets/vscode-plugin-diff-highlighting-flowchart.png) 
 
 **Sequence Diagram Highlighting Example:**
 <!-- Sequence diagram highlighting example will be added here -->
 
-![vscode-plugin-diff-highlighting-sequence](https://mermaid.ai/docs/img/plugins/vscode-plugin-diff-highlighting-sequence.png)
+![vscode-plugin-diff-highlighting-sequence](readme-assets/vscode-plugin-diff-highlighting-sequence.png)
 
 
 
 #### Refresh 
 To get the latest changes of diagrams from Mermaid, click on the button named Refresh at the top in the side panel.
 
-![Refresh ](https://mermaid.ai/docs/img/plugins/vscode-plugin-refresh.png)
+![Refresh ](readme-assets/vscode-plugin-refresh.png)
 
 #### Open in Web View 
 Users now have the option to open and edit diagrams in the web view on https://mermaid.ai in the browser. This will enable them to use the best-in-class Visual Editor with drag and drop interface to modify the diagram, Mermaid AI, use diagrams in Presentations etc
-![Open in Web View](https://mermaid.ai/docs/img/plugins/vscode-plugin-mermaidchart.png)
+![Open in Web View](readme-assets/vscode-plugin-mermaidchart.png)
 
 ### Mermaid AI Skills for GitHub Copilot
 
@@ -652,7 +652,7 @@ Once the skills are in your repo, Copilot can use Mermaid extension capabilities
 > **Note**<br/>
 > Mermaid AI Skills are for **GitHub Copilot in VS Code** only. They rely on VS Code commands and Copilot LM tools, which other AI IDEs cannot invoke the same way.
 
-![vscode-plugin-ai-skills](https://mermaid.ai/docs/img/plugins/vscode-plugin-ai-skills.gif)
+![vscode-plugin-ai-skills](readme-assets/vscode-plugin-ai-skills.gif)
 
 ### Commands
 

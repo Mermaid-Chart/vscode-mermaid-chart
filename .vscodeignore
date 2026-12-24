@@ -8,6 +8,6 @@ vsc-extension-quickstart.md
 **/.eslintrc.json
 **/*.map
 **/*.ts
-!images/**  # ✅ Allow all images
+readme-assets/**
 .npmrc
 webview/.npmrc
